@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+.env.local
+*.key
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded models & large outputs
+models/
+*.tgz
+*.tar.gz
+*.safetensors
+*.bin
+artifacts/*.png
+artifacts/eval_results.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

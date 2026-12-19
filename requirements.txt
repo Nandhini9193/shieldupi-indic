@@ -1,0 +1,13 @@
+adaption
+python-dotenv
+pandas
+pyarrow
+matplotlib
+huggingface_hub
+kaggle
+transformers
+peft
+torch
+accelerate
+gradio
+scikit-learn

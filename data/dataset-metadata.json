@@ -1,0 +1,11 @@
+{
+  "title": "ShieldUPI-Indic: Multilingual Indian Scam Detection Dataset",
+  "id": "REPLACE_WITH_KAGGLE_USERNAME/shieldupi-indic-dataset",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "subtitle": "English, Hinglish and Indic code-mixed UPI, KYC and digital arrest scam messages",
+  "description": "Curated instruction-tuning dataset (48 seed training rows + 20 strictly held-out evaluation rows) for detecting Indian UPI collect/QR scams, fake KYC SMS, digital arrest threats, APK malware lures, and separating them from legitimate bank OTP and debit alerts. All phone numbers, account numbers, and links are synthetic placeholders with zero personal data."
+}
