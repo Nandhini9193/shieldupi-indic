@@ -1,7 +1,7 @@
 {
   "dataset_id": "c108732d-3790-4435-9666-a905813d7348",
   "mode": "upload",
-  "source": "C:\\Users\\new\\.gemini\\antigravity\\scratch\\shieldupi-indic\\data\\seed_train.csv",
+  "source": "data/seed_train.csv",
   "name": "shieldupi-indic-train",
   "adapt_run_id": "dataset-764748bb-3ac9-4596-99bc-1943a16fe3d9-1797649270589",
   "adapt_response": "DatasetAdaptResponse(run_id='dataset-764748bb-3ac9-4596-99bc-1943a16fe3d9-1797649270589', dataset_id='764748bb-3ac9-4596-99bc-1943a16fe3d9', estimated_minutes=11.0, estimated_credits_consumed=1.0, estimate=False, blueprint=None, multimodal_pricing_applied=False, credit_multiplier=None, estimatedMinutes=11, estimatedCreditsConsumed=1, multimodalPricingApplied=False)"
