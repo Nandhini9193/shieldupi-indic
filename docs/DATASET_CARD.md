@@ -33,6 +33,7 @@ A small, practical instruction-tuning dataset I created for testing and training
   - Adaption Quality Grade: **A (`10.0 / 10.0`)**
   - Completion quality improved from `9.88` to **`10.00`** (`+1.2%`, `std = 0.0`)
   - Message quality: `9.94 / 10.0` (78.4th percentile vs Adaption reference mean `8.36`)
+- `augmented_1098_train.jsonl`: **1,098 rows** (`9.18 MB`) exported from Adaption (`edab8712-68d4-45ef-9562-a8816334f16a`) — the exact training set used by AutoScientist (`48` Grade-A adapted + `850` domain synthetic + `200` general).
 
 ## Columns
 
