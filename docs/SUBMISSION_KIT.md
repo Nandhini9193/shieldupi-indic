@@ -23,7 +23,7 @@ Pick the closest option in the HackCulture dropdown (usually Cybersecurity / AI 
 - GitHub repo: `https://github.com/Nandhini9193/shieldupi-indic`
 - Hugging Face dataset: `https://huggingface.co/datasets/Nandhini9193/shieldupi-indic-dataset`
 - Hugging Face model: `https://huggingface.co/Nandhini9193/shieldupi-indic`
-- Kaggle dataset: `https://www.kaggle.com/datasets/<your-kaggle-username>/shieldupi-indic-dataset`
+- Kaggle dataset: `https://www.kaggle.com/datasets/nandhini9193/shieldupi-indic`
 
 ---
 
@@ -40,7 +40,7 @@ Pick the closest option in the HackCulture dropdown (usually Cybersecurity / AI 
 > Sharing the code, dataset, Kaggle notebook, and model openly here:
 > GitHub: https://github.com/Nandhini9193/shieldupi-indic
 > Hugging Face: https://huggingface.co/Nandhini9193/shieldupi-indic
-> Kaggle: <KAGGLE_LINK>
+> Kaggle: https://www.kaggle.com/datasets/nandhini9193/shieldupi-indic
 >
 > Thanks to @Adaption and @HackCulture for putting this challenge together. Would love feedback on what regional scam patterns I should add next.
 >
