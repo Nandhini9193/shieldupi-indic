@@ -72,8 +72,14 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"Extracting {archive_path} -> {out_dir} ...")
-    with tarfile.open(archive_path, "r:gz") as tar:
-        tar.extractall(path=out_dir)
+    with archive_path.open("rb") as f:
+        magic = f.read(4)
+    if magic == b"\x28\xb5\x2f\xfd":
+        with tarfile.open(archive_path, "r:zst") as tar:
+            tar.extractall(path=out_dir)
+    else:
+        with tarfile.open(archive_path, "r:gz") as tar:
+            tar.extractall(path=out_dir)
 
     print("\nExtracted files:")
     for p in sorted(out_dir.rglob("*")):

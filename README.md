@@ -97,13 +97,32 @@ Every prediction returns JSON with seven fields:
    python app.py
    ```
 
-## Results so far
+## Training & results
+
+### Adaptive Data (`764748bb-3ac9-4596-99bc-1943a16fe3d9`)
+- Quality grade: **A (10.0 / 10.0)**
+- Completion quality: `9.88 -> 10.00` (+1.2%, `std = 0.0` across all 48 curated rows)
+- Message quality: `9.94 / 10.0` (78.4th percentile vs Adaption reference mean `8.36`)
+
+### AutoScientist (`985bc29c-1a8f-445c-902e-75c3b33b378a`)
+- Base model: `togethercomputer/Qwen3.5-4B` (LoRA `r=16, alpha=32, dropout=0.1` on all linear projections)
+- Effective rows: **1,098** (`48` Grade-A adapted + `850` domain synthetic + `200` general)
+- Completed **2 / 3 iterations**, best win rate: **54.21%** (`0.5421`)
+- Best hyperparams found: cosine LR `2e-4`, 5 epochs (110 steps), warmup `0.05`, weight decay `0.01`
+- Saved adapter: `models/shieldupi-indic-adapter/adapter_model.safetensors` (**81.04 MB**)
+- Training loss went from `1.224` down to `0.589` min (`0.751` final). Eval loss bottomed at `1.094` at epoch 2 (step 44) and drifted slightly up to `1.146` by epoch 5—honest sign that early stopping at epoch 2 or adding more real regional messages would help in a v2 run.
+
+![AutoScientist training loss curve](artifacts/training_loss_curve.svg)
+
+### Held-out benchmark (20 messages, zero training overlap)
 
 | Model | Accuracy | Macro F1 | SCAM Recall | SAFE FP Rate | 1930 Compliance | Risk MAE |
 |---|---:|---:|---:|---:|---:|---:|
 | Keyword baseline (`05_evaluate_benchmark.py`) | 65.0% | 64.4% | 50.0% | 16.7% | 50.0% | 29.4 |
-| Base LLM (zero-shot) | pending live run | - | - | - | - | - |
-| ShieldUPI-Indic (AutoScientist FT) | pending live run | - | - | - | - | - |
+| `gemma-4-26b-a4b-it` (zero-shot, 26B) | 90.0% | 84.7% | 100.0% | 0.0% | 100.0% | 6.1 |
+| ShieldUPI-Indic (`Qwen3.5-4B` LoRA, 81 MB) | run via Kaggle T4 notebook (`notebooks/shieldupi_indic_kaggle.ipynb`) | - | - | - | - | - |
+
+AutoScientist internal win rate: **0.5421** (54.21%) vs Adaption's baseline evaluation.
 
 ## Notes and disclaimer
 

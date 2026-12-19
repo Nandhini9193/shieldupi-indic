@@ -29,7 +29,10 @@ A small, practical instruction-tuning dataset I created for testing and training
 - `eval_benchmark.jsonl` / `eval_benchmark.csv`: 20 held-out test rows (10 `SCAM`, 4 `SUSPICIOUS`, 6 `SAFE`).
   - Languages: 14 English, 5 Hinglish, 1 Kannada-English (`indic_mix`).
   - Checked by script to guarantee zero message overlap with `seed_train`.
-- `adapted_train.jsonl`: added after running Adaption Adaptive Data refinement/augmentation.
+- `adapted_train.jsonl`: **48 rows** refined by Adaption Adaptive Data (Dataset ID `764748bb-3ac9-4596-99bc-1943a16fe3d9`).
+  - Adaption Quality Grade: **A (`10.0 / 10.0`)**
+  - Completion quality improved from `9.88` to **`10.00`** (`+1.2%`, `std = 0.0`)
+  - Message quality: `9.94 / 10.0` (78.4th percentile vs Adaption reference mean `8.36`)
 
 ## Columns
 

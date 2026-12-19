@@ -1,0 +1,14 @@
+{
+  "run_id": "985bc29c-1a8f-445c-902e-75c3b33b378a",
+  "dataset_id": "c108732d-3790-4435-9666-a905813d7348",
+  "model": "Qwen/Qwen3.5-4B",
+  "status": "succeeded",
+  "iterations_completed": 2.0,
+  "best_win_rate": 0.5421,
+  "best_accuracy": null,
+  "best_hyperparams": "BestHyperparams(training_type='lora', n_epochs=5.0, learning_rate=0.0002, batch_size='max', lora_r=16.0, lora_alpha=32.0, lora_dropout=0.1, lora_trainable_modules='k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj', lr_scheduler_type='cosine', min_lr_ratio=0.1, scheduler_num_cycles=0.5, warmup_ratio=0.05, max_grad_norm=1.0, weight_decay=0.01, train_on_inputs=False, dpo_beta=None, dpo_normalize_logratios_by_length=None, rpo_alpha=None, simpo_gamma=None)",
+  "download_available": true,
+  "error": "None",
+  "completed_at": "2026-12-19 04:41:02.369000+00:00",
+  "raw": "AutoscientistRun(id='985bc29c-1a8f-445c-902e-75c3b33b378a', dataset_id='c108732d-3790-4435-9666-a905813d7348', model='Qwen/Qwen3.5-4B', status='succeeded', created_at=datetime.datetime(2026, 12, 19, 3, 14, 48, 323000, tzinfo=datetime.timezone.utc), completed_at=datetime.datetime(2026, 12, 19, 4, 41, 2, 369000, tzinfo=TzInfo(0)), iterations_completed=2.0, max_iterations=3.0, target_win_rate=0.8, best_win_rate=0.5421, training_method='instruction', alignment_dpo_fraction=None, best_hyperparams=BestHyperparams(training_type='lora', n_epochs=5.0, learning_rate=0.0002, batch_size='max', lora_r=16.0, lora_alpha=32.0, lora_dropout=0.1, lora_trainable_modules='k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj', lr_scheduler_type='cosine', min_lr_ratio=0.1, scheduler_num_cycles=0.5, warmup_ratio=0.05, max_grad_norm=1.0, weight_decay=0.01, train_on_inputs=False, dpo_beta=None, dpo_normalize_logratios_by_length=None, rpo_alpha=None, simpo_gamma=None), column_mapping=ColumnMapping(prompt='original_prompt', completion='fused_generation', reasoning_trace=None, chosen=None, rejected=None), warm_start=None, download_available=True, error=None, score_metric='win_rate', best_accuracy=None)"
+}

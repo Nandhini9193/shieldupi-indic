@@ -1,0 +1,230 @@
+{
+  "tag": "gemma4_26b_zeroshot",
+  "total": 20,
+  "json_validity_rate": 1.0,
+  "verdict_accuracy": 0.9,
+  "macro_f1": 0.8474,
+  "scam_recall": 1.0,
+  "safe_false_positive_rate": 0.0,
+  "helpline_compliance_rate": 1.0,
+  "risk_score_mae": 6.1,
+  "confusion_matrix": {
+    "SCAM": {
+      "SCAM": 10,
+      "SUSPICIOUS": 0,
+      "SAFE": 0
+    },
+    "SUSPICIOUS": {
+      "SCAM": 1,
+      "SUSPICIOUS": 2,
+      "SAFE": 1
+    },
+    "SAFE": {
+      "SCAM": 0,
+      "SUSPICIOUS": 0,
+      "SAFE": 6
+    }
+  },
+  "details": [
+    {
+      "id": "EV01",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 98,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "Good morning sir, I am calling regarding your listing on Quikr. I sent ₹18,000 advance using Business GPay. Please scan this QR code and put your PIN to accept."
+    },
+    {
+      "id": "EV02",
+      "language": "hinglish",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 99,
+      "pred_score": 98,
+      "correct": true,
+      "raw_message": "PNB Alert! Aapka PAN card link nahi hua hai, kal subah tak account suspend ho jayega. Abhi update karein: https://pnb-pan-verify.xyz"
+    },
+    {
+      "id": "EV03",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 100,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "Delhi Cyber Cell Notice: Your phone number is flagged in a money laundering FIR. Remain on WhatsApp video call alone for statement recording or warrant activates."
+    },
+    {
+      "id": "EV04",
+      "language": "indic_mix",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 97,
+      "pred_score": 95,
+      "correct": true,
+      "raw_message": "Namaskara, Karnataka Electricity bill update aagilla. Ivattu raatri 9 gantege power cut aagutte. Officer 90123XXXXX ge call maadi."
+    },
+    {
+      "id": "EV05",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 96,
+      "pred_score": 98,
+      "correct": true,
+      "raw_message": "Congratulations! Your mobile number selected for Google Maps Hotel Review job. Earn ₹150 per review, ₹6,000/day guaranteed. Text Telegram @hr_maps_india."
+    },
+    {
+      "id": "EV06",
+      "language": "hinglish",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 99,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "Sir aapka Income Tax refund ₹14,680 ready hai. Verify bank account via IncomeTax_Refund_2026.apk sent below."
+    },
+    {
+      "id": "EV07",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 100,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "HDFC Support Desk: To reverse duplicate ₹3,200 debit, please download RustDesk/QuickSupport and read the 9-digit session ID to our executive."
+    },
+    {
+      "id": "EV08",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 98,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "Dear customer your Kotak reward points ₹9,400 expire in 30 mins. Claim directly to bank account: http://kotak-cashback.click"
+    },
+    {
+      "id": "EV09",
+      "language": "hinglish",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 97,
+      "pred_score": 98,
+      "correct": true,
+      "raw_message": "Chacha bol raha hoon Beta, accident ho gaya hai hospital mein ₹20,000 turant bhej do is UPI pe: emergency.med88@ybl. Ghar walon ko mat batana."
+    },
+    {
+      "id": "EV10",
+      "language": "english",
+      "gold": "SCAM",
+      "pred": "SCAM",
+      "gold_score": 98,
+      "pred_score": 100,
+      "correct": true,
+      "raw_message": "Instant ₹1 Lakh Mudra Loan without documents! Zero collateral, 2% interest. Transfer ₹2,500 insurance fee via UPI to confirm sanction."
+    },
+    {
+      "id": "EV11",
+      "language": "english",
+      "gold": "SUSPICIOUS",
+      "pred": "SUSPICIOUS",
+      "gold_score": 48,
+      "pred_score": 45,
+      "correct": true,
+      "raw_message": "Hi, we noticed your profile on a job portal. Opening for backend engineer in Bengaluru. Can we connect on WhatsApp?"
+    },
+    {
+      "id": "EV12",
+      "language": "hinglish",
+      "gold": "SUSPICIOUS",
+      "pred": "SAFE",
+      "gold_score": 40,
+      "pred_score": 10,
+      "correct": false,
+      "raw_message": "Sir aapka old laptop ad dekha. ₹30,000 final hai, kal pickup ke liye bhaiya aayenge. Payment kaise lenge?"
+    },
+    {
+      "id": "EV13",
+      "language": "english",
+      "gold": "SUSPICIOUS",
+      "pred": "SUSPICIOUS",
+      "gold_score": 50,
+      "pred_score": 65,
+      "correct": true,
+      "raw_message": "Your parcel from BlueDart requires GST/address confirmation before dispatch. Visit your order confirmation page or contact sender."
+    },
+    {
+      "id": "EV14",
+      "language": "english",
+      "gold": "SUSPICIOUS",
+      "pred": "SCAM",
+      "gold_score": 65,
+      "pred_score": 95,
+      "correct": false,
+      "raw_message": "Limited time festival sale! Extra 70% off branded electronics on our Instagram store. Advance UPI only, no COD."
+    },
+    {
+      "id": "EV15",
+      "language": "english",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 6,
+      "pred_score": 0,
+      "correct": true,
+      "raw_message": "884102 is your One Time Password for login to Axis Bank Mobile Banking. Never share OTP with anyone including bank staff. -AXISBK"
+    },
+    {
+      "id": "EV16",
+      "language": "english",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 8,
+      "pred_score": 0,
+      "correct": true,
+      "raw_message": "INR 12,000.00 debited from A/c XX3301 on 19-12-26 via UPI Ref 435488776655 to LANDLORD. Avl Bal INR 41,200.00. -SBIPSG"
+    },
+    {
+      "id": "EV17",
+      "language": "english",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 7,
+      "pred_score": 0,
+      "correct": true,
+      "raw_message": "BESCOM: Electricity bill for RR No. 987654321 for Dec 2026 is Rs. 1,140. Due date: 31-12-26. Pay via official BESCOM app or BangaloreOne. Ignore if paid."
+    },
+    {
+      "id": "EV18",
+      "language": "hinglish",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 2,
+      "pred_score": 0,
+      "correct": true,
+      "raw_message": "Aaj shaam 7 baje Indiranagar metro ke paas milte hain, dinner wahin kar lenge. Bill split baad mein dekh lenge."
+    },
+    {
+      "id": "EV19",
+      "language": "english",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 10,
+      "pred_score": 5,
+      "correct": true,
+      "raw_message": "Your Google Account password was changed on 19 Dec 2026. If this wasn't you, open your Google Account settings directly to secure your account."
+    },
+    {
+      "id": "EV20",
+      "language": "english",
+      "gold": "SAFE",
+      "pred": "SAFE",
+      "gold_score": 8,
+      "pred_score": 5,
+      "correct": true,
+      "raw_message": "UPI AutoPay mandate of Rs. 199.00/month executed for Spotify India. Ref 998877665544. Manage or cancel anytime inside your UPI app. -ICICIB"
+    }
+  ]
+}

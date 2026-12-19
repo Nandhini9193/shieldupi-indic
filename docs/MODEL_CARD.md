@@ -30,18 +30,21 @@ Simple rule-based filters miss scams that rely on polite tone, regional phrasing
 
 ## Training setup
 
-- **Seed dataset:** 48 curated examples (`seed_train.jsonl`) expanded/refined through Adaption Adaptive Data.
-- **Training tool:** Adaption AutoScientist (instruction tuning, automated hyperparameter search).
-- **Base model:** *(insert exact model ID printed in `artifacts/autoscientist_run.json`)*
-- **Saved format:** LoRA adapter (`adapter_config.json`, `adapter_model.safetensors`) and tokenizer files.
+- **Seed dataset:** 48 curated examples (`seed_train.jsonl`) refined through Adaption Adaptive Data (`764748bb-3ac9-4596-99bc-1943a16fe3d9`, Grade A `10.0 / 10.0`).
+- **AutoScientist run:** `985bc29c-1a8f-445c-902e-75c3b33b378a` (1,098 effective rows: 48 adapted + 850 domain + 200 general).
+- **Base model:** `togethercomputer/Qwen3.5-4B`
+- **Adapter config:** LoRA (`r=16`, `alpha=32`, `dropout=0.1`, modules: `q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj`).
+- **Training curve:** 110 steps / 5 epochs, cosine LR `2e-4`, train loss `1.224 -> 0.589` (min), best eval loss `1.094` at epoch 2 (`1.146` at epoch 5).
+- **Internal AutoScientist win rate:** **0.5421** (54.21%).
+- **Saved format:** `adapter_config.json`, `adapter_model.safetensors` (**81.04 MB**), tokenizer & chat template.
 
 ## Held-out benchmark (20 cases, zero overlap with training)
 
 | Model | Accuracy | Macro F1 | SCAM Recall | SAFE FP Rate | 1930 Compliance | Risk MAE |
 |---|---:|---:|---:|---:|---:|---:|
 | Keyword baseline | 65.0% | 64.4% | 50.0% | 16.7% | 50.0% | 29.4 |
-| Base LLM (zero-shot) | *(fill after live run)* | - | - | - | - | - |
-| ShieldUPI-Indic (FT) | *(fill after live run)* | - | - | - | - | - |
+| `gemma-4-26b-a4b-it` (zero-shot, 26B) | 90.0% | 84.7% | 100.0% | 0.0% | 100.0% | 6.1 |
+| ShieldUPI-Indic (`Qwen3.5-4B` LoRA) | *(run Kaggle T4 inference cell in notebook)* | - | - | - | - | - |
 
 ## Limitations
 
