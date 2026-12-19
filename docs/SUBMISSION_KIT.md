@@ -21,8 +21,8 @@ Pick the closest option in the HackCulture dropdown (usually Cybersecurity / AI 
 
 **Links to paste after publishing**
 - GitHub repo: `https://github.com/Nandhini9193/shieldupi-indic`
-- Hugging Face dataset: `https://huggingface.co/datasets/<your-hf-username>/shieldupi-indic-dataset`
-- Hugging Face model: `https://huggingface.co/<your-hf-username>/shieldupi-indic`
+- Hugging Face dataset: `https://huggingface.co/datasets/Nandhini9193/shieldupi-indic-dataset`
+- Hugging Face model: `https://huggingface.co/Nandhini9193/shieldupi-indic`
 - Kaggle dataset: `https://www.kaggle.com/datasets/<your-kaggle-username>/shieldupi-indic-dataset`
 
 ---
@@ -38,8 +38,8 @@ Pick the closest option in the HackCulture dropdown (usually Cybersecurity / AI 
 > Using Adaption, I refined and expanded the dataset with Adaptive Data and trained a custom adapter with AutoScientist that outputs clean JSON with the verdict, risk score, red flags, and 1930 / cybercrime.gov.in reporting guidance.
 >
 > Sharing the code, dataset, Kaggle notebook, and model openly here:
-> GitHub: <GITHUB_LINK>
-> Hugging Face: <HF_MODEL_LINK>
+> GitHub: https://github.com/Nandhini9193/shieldupi-indic
+> Hugging Face: https://huggingface.co/Nandhini9193/shieldupi-indic
 > Kaggle: <KAGGLE_LINK>
 >
 > Thanks to @Adaption and @HackCulture for putting this challenge together. Would love feedback on what regional scam patterns I should add next.
