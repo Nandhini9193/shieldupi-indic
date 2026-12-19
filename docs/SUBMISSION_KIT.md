@@ -20,7 +20,7 @@ These are written in plain, natural language so your submission reads like somet
 Pick the closest option in the HackCulture dropdown (usually Cybersecurity / AI Safety / FinTech / Multilingual AI / Open Source).
 
 **Links to paste after publishing**
-- GitHub repo: `https://github.com/<your-username>/shieldupi-indic`
+- GitHub repo: `https://github.com/Nandhini9193/shieldupi-indic`
 - Hugging Face dataset: `https://huggingface.co/datasets/<your-hf-username>/shieldupi-indic-dataset`
 - Hugging Face model: `https://huggingface.co/<your-hf-username>/shieldupi-indic`
 - Kaggle dataset: `https://www.kaggle.com/datasets/<your-kaggle-username>/shieldupi-indic-dataset`
